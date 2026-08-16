@@ -27,7 +27,7 @@ jobs:
       # Default is 5 minutes of pointless waiting after the plan is posted.
       PREVIEW_TIMEOUT_MS: "15000"
     steps:
-      - uses: VC444/greenlight@v1.0.0
+      - uses: VC444/greenlight@v1
         with:
           llm-api-key: ${{ secrets.GREENLIGHT_API_KEY }}
           model: fireworks/accounts/fireworks/models/kimi-k2p7-code
